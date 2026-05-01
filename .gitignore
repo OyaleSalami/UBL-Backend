@@ -55,3 +55,14 @@ CodeCoverage/
 *.VisualState.xml
 TestResult.xml
 nunit-*.xml
+
+# SpacetimeDB CLI local state and generated code
+.spacetimedb/
+
+# C# build artifacts
+bin/
+obj/
+*.csproj.user
+
+# Local appsettings (if any, containing credentials)
+appsettings.json

@@ -1,0 +1,8 @@
+{
+  "dev": {
+    "run": "dotnet run"
+  },
+  "server": "maincloud",
+  "module-path": "./spacetimedb",
+  "database": "ubl-backend-bh54v"
+}
